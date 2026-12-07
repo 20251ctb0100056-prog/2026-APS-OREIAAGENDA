@@ -32,6 +32,10 @@ O PetAgenda é um sistema para ajudar na organização dos agendamentos de servi
 | [4.2.6 Banco de Dados](docs/4.2.6-banco-de-dados.md) | ✅ |
 | [4.2.7 Design de Interface](docs/4.2.7-design-de-interface.md) | ✅ |
 
+## Uso de IA
+
+O cliente, o problema e as seções 3.1, 4.1 e 4.2.1 são meus. O Claude (Anthropic) ajudou a reescrever as seções 4.2.2 a 4.2.7 a partir do que eu já tinha, a gerar os diagramas e a montar a primeira versão das telas; eu revisei os textos e fiz o protótipo no Figma.
+
 ## Tecnologias
 
 > 🔒 Esta parte entra na Aula 30, junto com as seções 3.2 e 3.3. Deixe como está até lá.
