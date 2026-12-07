@@ -9,14 +9,29 @@ IFPR, Centro de Referência Ponta Grossa. Técnico em Informática Integrado ao 
 
 ## Apresentação do projeto
 
-O PetAgenda é um sistema para ajudar na organização dos agendamentos de serviços de um pet shop. Atualmente, os horários podem ser controlados de forma manual, o que pode causar confusão e conflitos entre os atendimentos. O sistema permitirá registrar os pets, seus responsáveis e os serviços que serão realizados. Também ajudará o atendente a consultar os horários disponíveis e organizar os atendimentos do dia.
+O PetAgenda é um sistema para ajudar na organização dos agendamentos de serviços de um pet shop. Hoje os horários são controlados de forma manual, o que pode causar confusão e dois atendimentos no mesmo horário. O sistema permite registrar os pets, seus responsáveis e os serviços, consultar os horários marcados e cancelar agendamentos, para que o atendente do balcão organize os atendimentos do dia sem conflito.
 
----
+## Demonstração
 
-## Estrutura da Documentação
+![Tela principal do PetAgenda: Marcar atendimento](prototipos/tela-1.png)
 
-- [x] **3.1 Visão Geral do Sistema**
-- [x] **4.1 Especificação de Requisitos**
-- [x] **4.2.1 Levantamento de Requisitos**
-- [x] **4.2.2 Modelagem de Casos de Uso**
-- [x] ** 4.2.5-atividade.md
+## Sumário da documentação
+
+| Seção | Situação |
+|---|---|
+| [3.1 Abordagem de Desenvolvimento](docs/3.1-abordagem-de-desenvolvimento.md) | ✅ |
+| [3.2 Ferramentas e Tecnologias](docs/3.2-ferramentas-e-tecnologias.md) | 🔒 |
+| [3.3 Arquitetura do Sistema](docs/3.3-arquitetura-do-sistema.md) | 🔒 |
+| [4.1 Descrição do Projeto](docs/4.1-descricao-do-projeto.md) | ✅ |
+| [4.2 Análise do Sistema](docs/4.2-analise-do-sistema.md) | 🔒 |
+| [4.2.1 Levantamento de Requisitos](docs/4.2.1-levantamento-de-requisitos.md) | ✅ |
+| [4.2.2 Casos de Uso](docs/4.2.2-casos-de-uso.md) | ✅ |
+| [4.2.3 Classes](docs/4.2.3-classes.md) | ✅ |
+| [4.2.4 Sequência](docs/4.2.4-sequencia.md) | ✅ |
+| [4.2.5 Atividade](docs/4.2.5-atividade.md) | ✅ |
+| [4.2.6 Banco de Dados](docs/4.2.6-banco-de-dados.md) | ✅ |
+| [4.2.7 Design de Interface](docs/4.2.7-design-de-interface.md) | ✅ |
+
+## Tecnologias
+
+> 🔒 Esta parte entra na Aula 30, junto com as seções 3.2 e 3.3. Deixe como está até lá.
